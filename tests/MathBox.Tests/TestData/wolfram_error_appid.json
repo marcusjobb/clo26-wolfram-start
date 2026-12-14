@@ -1,0 +1,7 @@
+{
+  "queryresult": {
+    "success": false,
+    "error": { "code": "2", "msg": "Appid missing" },
+    "numpods": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 2,
+    "timedout": "Plot",
+    "pods": [
+      { "title": "Input", "id": "Input", "error": false, "numsubpods": 1,
+        "subpods": [ { "title": "", "plaintext": "integrate sin(x)/x" } ] },
+      { "title": "Indefinite integral", "id": "IndefiniteIntegral", "error": { "code": "1", "msg": "Pod timed out" }, "numsubpods": 0,
+        "subpods": [] }
+    ]
+  }
+}

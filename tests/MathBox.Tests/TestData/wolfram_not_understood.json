@@ -1,0 +1,10 @@
+{
+  "queryresult": {
+    "success": false,
+    "error": false,
+    "numpods": 0,
+    "datatypes": "",
+    "didyoumeans": { "score": "0.6", "level": "medium", "val": "solve x^2 - 4 = 0" },
+    "tips": { "text": "Check your spelling, and use English" }
+  }
+}

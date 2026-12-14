@@ -1,0 +1,13 @@
+{
+  "queryresult": {
+    "success": true,
+    "error": false,
+    "numpods": 2,
+    "pods": [
+      { "title": "Input", "id": "Input", "error": false, "numsubpods": 1,
+        "subpods": [ { "title": "", "plaintext": "x^2 - 4 = 0" } ] },
+      { "title": "Solutions", "id": "Solution", "error": false, "numsubpods": 2,
+        "subpods": [ { "title": "", "plaintext": "x = -2" }, { "title": "", "plaintext": "x = 2" } ] }
+    ]
+  }
+}
