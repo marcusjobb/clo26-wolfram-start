@@ -2,12 +2,104 @@
   "queryresult": {
     "success": true,
     "error": false,
-    "numpods": 2,
+    "numpods": 6,
+    "datatypes": "Solve",
+    "parsetimedout": false,
+    "inputstring": "solve x^2 - 4 = 0",
     "pods": [
-      { "title": "Input", "id": "Input", "error": false, "numsubpods": 1,
-        "subpods": [ { "title": "", "plaintext": "x^2 - 4 = 0" } ] },
-      { "title": "Solutions", "id": "Solution", "error": false, "numsubpods": 2,
-        "subpods": [ { "title": "", "plaintext": "x = -2" }, { "title": "", "plaintext": "x = 2" } ] }
-    ]
+      {
+        "title": "Input interpretation",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": "solve x^2 - 4 = 0"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Identity",
+        "id": "Input",
+        "position": 1
+      },
+      {
+        "title": "Result",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": "x = ±2"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Solve",
+        "id": "Result",
+        "position": 10,
+        "primary": true
+      },
+      {
+        "title": "Root plot",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": ""
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Solve",
+        "id": "RootPlot",
+        "position": 200
+      },
+      {
+        "title": "Number line",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": ""
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Solve",
+        "id": "NumberLine",
+        "position": 611
+      },
+      {
+        "title": "Sum of roots",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": "0"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Solve",
+        "id": "SumOfRoots",
+        "position": 3000
+      },
+      {
+        "title": "Product of roots",
+        "subpods": [
+          {
+            "title": "",
+            "subpodindex": 1,
+            "plaintext": "-4"
+          }
+        ],
+        "numsubpods": 1,
+        "error": false,
+        "scanner": "Solve",
+        "id": "ProductOfRoots",
+        "position": 3001
+      }
+    ],
+    "timedout": "",
+    "timedoutpods": ""
   }
 }

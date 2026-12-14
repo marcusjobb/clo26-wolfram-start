@@ -42,13 +42,13 @@ Filerna ligger i `tests/MathBox.Tests/TestData/`. Alla fel ska bli en `WolframEx
 
 | # | Form | Fil |
 |---|------|-----|
-| 1 | Lyckat svar med rutor (pods) | `wolfram_ok.json` |
-| 2 | Frågan **förstods inte** (`success: false`, inga rutor, kanske `didyoumeans`) | `wolfram_not_understood.json` |
-| 3 | Fel på anropet, till exempel fel nyckel (`error` är ett **objekt** i stället för `false`) | `wolfram_error_appid.json` |
-| 4 | Lyckat svar, men **en ruta har fel** | `wolfram_pod_error.json` |
+| 1 | Lyckat svar med rutor (pods). Några rutor (grafer) har **tom text** | `wolfram_ok.json` |
+| 2 | Frågan **förstods inte**: statuskod 200, men `success: false`, inga rutor och en lista `didyoumeans` | `wolfram_not_understood.json` |
+| 3 | Fel nyckel: statuskod **401** och en JSON som **saknar `queryresult`** helt (`{"status":401,"message":...}`) | `wolfram_error_appid.json` |
+| 4 | Lyckat svar, men **en ruta har fel** (`error` på rutan är ett objekt, inte `false`). Den här filen är handgjord efter Wolframs dokumentation | `wolfram_pod_error.json` |
 
 Lägg också till två egna fall: svaret är **inte JSON** (till exempel en HTML-felsida eller ren text vid fel nyckel) och svaret har **tom text**. Skriv en egen testfil för minst ett av dem.
-Notera att `error` är ibland `false` och ibland ett objekt, och att statuskoden ensam inte räcker.
+Notera att formen på svaret ändras: `error` är ibland `false` och ibland ett objekt, ett fel kan sakna `queryresult` helt, och statuskoden ensam räcker inte.
 
 **Beslut att motivera i `RAPPORT.md`:** form 4. Visar du de rutor som gick bra och säger att en saknas, eller avbryter du helt? Vad är bäst för användaren?
 

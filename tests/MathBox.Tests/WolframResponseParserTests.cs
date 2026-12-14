@@ -15,9 +15,9 @@ public class WolframResponseParserTests
         WolframResult result = WolframResponseParser.Parse(200, body);
 
         // Assert
-        Assert.Equal(2, result.Pods.Count);
-        Assert.Equal("Solutions", result.Pods[1].Title);
-        Assert.Equal(["x = -2", "x = 2"], result.Pods[1].Texts);
+        Pod resultPod = result.Pods.Single(p => p.Id == "Result");
+        Assert.Equal(6, result.Pods.Count);
+        Assert.Equal(["x = ±2"], resultPod.Texts);
     }
 
     // SLICE 1: skriv ett test per svarsform (se UPPGIFT.md), se dem bli röda, och rätta WolframResponseParser.

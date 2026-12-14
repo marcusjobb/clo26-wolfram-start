@@ -4,7 +4,21 @@
     "error": false,
     "numpods": 0,
     "datatypes": "",
-    "didyoumeans": { "score": "0.6", "level": "medium", "val": "solve x^2 - 4 = 0" },
-    "tips": { "text": "Check your spelling, and use English" }
+    "parsetimedout": false,
+    "inputstring": "asdf qwer zxcv blorp",
+    "didyoumeans": [
+      {
+        "score": "0.25",
+        "level": "low",
+        "val": "blorp"
+      },
+      {
+        "score": "0.2",
+        "level": "low",
+        "val": "qwer"
+      }
+    ],
+    "timedout": "",
+    "timedoutpods": ""
   }
 }
