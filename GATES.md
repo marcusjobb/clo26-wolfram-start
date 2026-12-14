@@ -19,6 +19,7 @@ Bocka `[x]` när du **kontrollerat**, inte när du tror. Det som saknas får du 
 - [ ] Fel nyckel, fråga som inte förstods och ingen uppkoppling ger ett meddelande, inte en krasch.
 
 ## Kodkvalitet
+- [ ] `CODEREVIEW_PROMPT.md` är körd **innan inlämning** (en sista gång när allt annat var klart), svaret ligger i `CODEREVIEW.md` med datum, och punkterna märkta **Bör** är åtgärdade eller motiverade.
 - [ ] Ingen död kod: oanvända metoder, fält, `using`, `TODO`, auskommenterat.
 - [ ] Namn på engelska, utskrifter på svenska, kommentarer förklarar varför.
 - [ ] Ingen kopierad logik, och varje klass har ett tydligt ansvar.

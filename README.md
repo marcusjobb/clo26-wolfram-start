@@ -2,7 +2,7 @@
 
 En konsolapp som ställer matematiska frågor till Wolfram|Alpha. Du får anropet över https färdigt. Resten bygger du, med tester och mock.
 
-Läs sedan `UPPGIFT.md`.
+Läs sedan `UPPGIFT.md`. Innan du lämnar in kör du `CODEREVIEW_PROMPT.md` och ser själv hur bra du gjort ifrån dig.
 
 ## Börja här
 

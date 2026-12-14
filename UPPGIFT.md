@@ -60,7 +60,7 @@ Notera att `error` är ibland `false` och ibland ett objekt, och att statuskoden
 4. **Fel blir meddelanden:** fel nyckel, fråga som inte förstods, svar som inte är JSON, tomt svar, ingen uppkoppling. *(C: kvalitetssäkra)*
 5. **Backlog och user stories.** `BACKLOG.md` med minst fyra user stories med Gherkin, estimat och status. **Kanban** (Trello eller GitHub Projects) med kolumnerna `Backlog`, `Sprint`, `Pågår`, `Granskning`, `Klart`, och `marcusjobb` inbjuden till tavlan. *(F: User Stories, Gherkin, backlog, estimera)*
 6. **Sprintar.** Två sprintar enligt tidsplanen. Planera varje sprint i `SCRUM.md` (mål, stories, estimat), skriv en rad per arbetsdag i loggen, och gör review och retrospektiv. *(K: Scrum)*
-7. **Ren kod.** Ingen oanvänd kod (metoder, fält, `using`, `TODO`, auskommenterat). Tydliga namn, kommentarer som säger *varför*. Inga byggvarningar. *(F: Clean Code)*
+7. **Ren kod och kodgranskning.** Ingen oanvänd kod (metoder, fält, `using`, `TODO`, auskommenterat). Tydliga namn, kommentarer som säger *varför*. Inga byggvarningar. Du kör **`CODEREVIEW_PROMPT.md`** innan du lämnar in, sparar svaret som `CODEREVIEW.md` och åtgärdar punkterna märkta **Bör** (eller motiverar). Marcus kör samma prompt, och det den visar att du missat måste kompletteras. *(F: Clean Code, kodkvalitetsverktyg)*
 8. **Hemligheter.** Nyckeln finns aldrig i koden, repot, historiken eller zippen.
 9. **Git.** Eget repo `clo26-wolfram-<förnamn>` (se README), `marcusjobb` inbjuden som medarbetare. Egna feature-brancher och pull requests (du läser din egen diff i PR:en och skriver vad du kontrollerat innan du mergar). Ingen pushar direkt på `main`, ingen omskriven historik, mergade brancher raderas, och feature-brancher lever högst två dagar. Minst tolv commits fördelade över hela perioden, med meddelanden som säger vad som gjordes.
 10. **Språk i koden:** namn på engelska, utskrifter på svenska.
@@ -83,7 +83,7 @@ Kräver att allt i G är uppfyllt.
 |-----|------|-----|
 | Repot | `clo26-wolfram-<förnamn>` | GitHub |
 | Zippen (Code, Download ZIP, från `main`) | `<förnamn>-clo26-wolfram.zip` | Classroom |
-| `README.md`, `RAPPORT.md`, `BACKLOG.md`, `SCRUM.md`, `GATES.md` | exakt så | repots rot, ingår i zippen |
+| `README.md`, `RAPPORT.md`, `BACKLOG.md`, `SCRUM.md`, `GATES.md`, `CODEREVIEW.md` | exakt så | repots rot, ingår i zippen |
 | Reflektion (några egna meningar per fråga) | `<förnamn>-reflektion.md` | Classroom, privat, inte i repot |
 
 `<förnamn>` är ditt, gemener, utan å, ä, ö (Åsa blir `asa`). Tecknen `< >` ska bort. Ingen `bin`, `obj`, nyckel eller annan zip i zippen.
@@ -97,4 +97,4 @@ Kräver att allt i G är uppfyllt.
 
 ## Bedömning
 
-Betyget sätts på dig som person. **G** kräver alla G-krav. **VG** kräver G och alla VG-krav. Marcus kontrollerar mot `GATES.md`. Det som saknas får du komplettera.
+Betyget sätts på dig som person. **G** kräver alla G-krav. **VG** kräver G och alla VG-krav. Marcus kontrollerar mot `GATES.md` och kör `CODEREVIEW_PROMPT.md`. Det som saknas får du komplettera, och kör du prompten själv först behöver du normalt inte komplettera något.
